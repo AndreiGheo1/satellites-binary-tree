@@ -1,0 +1,61 @@
+GHEORGHITA Andrei - grupa 313CA
+
+In implementarea acestei teme m-am folosit de laboratorul 7
+pentru a-mi crea heap-ul, a insera si a sterge elemente din
+el si pentru a vedea cel mai mic element din el, care este
+in acelasi timp si primul element din vector si am folosit
+si functia pentru eliberare a memoriei din heap, iar cu
+ajutorul parametrilor definiti la inceputul codului m-am
+putut deplasa cu usurinta prin elemente.
+
+Am facut structura pentru un nod din arbore care contine
+informatiile unui nod (frecventa si numele) si copii sai,
+dupa functia de comparare a doi sateliti pentru a-i ordona
+in min-heap. Am creat fiecare element din arbore, prin
+extragerea a celor mai mici doua elemente din heap si am
+format nodul ce reprezinta legatura dintre cele doua extrase,
+format din suma celor doua frecvente si concatenarea celor
+doua nume. La final am adaugat nodul creat in heap si am
+repetat procedeul pana am ramas cu radacina arborelui in
+heap.
+
+Cerinta 1
+
+Pentru aceasta cerinta am creat heap-ul si am alocat dinamic
+numele pentru fiecare satelit, apoi am atribuit satelitului
+numele citit, frecventa si l-am initializat fara copii. Am
+apelat functia care creeaza arborele si intoarce radacina si
+afisez arborele nivel cu nivel, iar la final eliberez memoria
+pentru heap si pentru arborele de sateliti.
+
+Cerinta 2
+
+Am initializat arborele ca la prima cerinta si l-am parcurs
+incepand cu nodul radacina. Mai departe am parcurs fiecare
+linie ce reprezinta un cod care contine codificarea pentru
+mai multe noduri, iar daca partea din cod era caracterul 0,
+atunci ma duc la copilul din stanga, iar daca am caracterul
+1 atunci ma duc la copilul din dreapta si fac pana cand ajung
+la un nod frunza, care nu are copii, si ii afisez numele.
+
+Cerinta 3
+
+La aceasta cerinta mi-am creat o functie cu ajutorul careia
+parcurg subarborle stang, apoi subarborele drept, pana cand
+ajung la nodul frunza la numele nodului frunza la care trebuie
+sa ajung, iar cand ajung scriu codificarea pentru toate numele
+citite pana in acel moment. Mai departe am urmat acelasi
+procedeu identic ca la cerintele trecute, pana in momentul in
+care mi-am creat arborele, apoi am citit fiecare nume de satelit
+si am realizat codificare pentru fiecare.
+
+Cerinta 4
+
+Am implementat o functie recursiva care imi genera cel mai
+apropiat ascendent comun pentru primele doua noduri citite si
+mai departe am facut cel mai apropiat ascendent pentru urmatorul
+nume citit si ascendentul generat din primele doua nume, iar
+procesul se repeta pentru toate nodurile si la final se afiseaza
+cel mai apropiat parinte fata de toate nodurile citite.
+
+In main am apelat pentru fiecare cerinta functia atribuita ei.
